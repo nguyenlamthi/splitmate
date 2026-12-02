@@ -14,21 +14,12 @@
 - **Testing & Security:** Vitest (unit), Supertest (API), Playwright (E2E), Semgrep (SAST)
 
 ## 3. Folder Structure
-**Current repository files (exists now):**
-- `README.md` — repository overview
-- `CLAUDE.md` — AI agent project context (this file)
-- `docs/problem-statement.md` — problem statement and MVP success criteria
-- `docs/PRD.md` — full PRD v1.0, MoSCoW scope, data model, and NFRs
-
-**Planned M1 workspace layout (to be created during M1 scaffold; not yet present):**
-- `package.json`, `.gitignore`, `.env.example` — root workspace config and env template
-- `docs/` — product and technical documentation
+- `package.json`, `.gitignore`, `.env.example`, `README.md`, `CLAUDE.md` — root workspace config, env template, and docs
+- `docs/` — product and technical documentation (`problem-statement.md`, `PRD.md`)
 - `client/` — React + Vite + TypeScript frontend workspace
 - `server/` — Node.js + Express + TypeScript + Prisma backend workspace
 
-## 4. Commands (Planned M1 npm Workspaces)
-> **Note:** Root `package.json` and workspaces do not exist yet; run these once M1 scaffold is created.
-
+## 4. Commands (npm Workspaces)
 - **Root:**
   - `npm run dev` — start client and server dev servers
   - `npm run build` — build workspaces
